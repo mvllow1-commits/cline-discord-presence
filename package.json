@@ -1,0 +1,32 @@
+{
+  "name": "cline-discord-presence",
+  "version": "0.1.0",
+  "description": "Discord Rich Presence for Cline (desktop app, CLI and extension). Reads local session files only.",
+  "type": "module",
+  "bin": {
+    "cline-presence": "bin/cline-presence.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/cline-presence.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cline",
+    "discord",
+    "rich-presence",
+    "discord-rpc"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@xhayper/discord-rpc": "1.5.1"
+  }
+}
